@@ -10,12 +10,10 @@ Andrea  Leonetti
 
 Simone Zaccariello
 
-¿Por qué es interesante este proyecto?
-Escribe aquí tu texto Escribe aquí tu texto Escribe aquí tu texto. 
-Nuevos temas
-Escribe aquí tu texto Escribe aquí tu texto. 
-Escribe aquí tu texto. 
+## ¿Por qué es interesante este proyecto?
+Nos parece interesante 
+
 Descripción
-¿Que queremos hacer?. 
-Funcionalidades: Texto Escribe aquí tu texto Escribe aquí tu texto. 
+¿Qué queremos hacer?.
+Funcionalidades:
 Tecnologías empleadas:
