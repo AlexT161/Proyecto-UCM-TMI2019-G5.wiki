@@ -21,4 +21,11 @@ Nos parece interesante porque usaremos tecnología de Realidad Aumentada y recon
 3. Una vez obtenido el texto, buscar la información de su menú en internet.
 4. Desplegar un layout del menú con la ayuda de Realidad Aumentada para el usuario.
 
-Tecnologías empleadas:
+# Tecnologías empleadas:
+1. Java para programar la aplicación en Android.
+2. API de Google Vision para analizar la foto.
+3. Alguna API para obtener el contenido del menú, las opciones son Yelp, Foursquare, The Fork, por mencionar algunas.
+4. Tecnología de Realidad Virtual para Android.
+
+# Planificación:
+
