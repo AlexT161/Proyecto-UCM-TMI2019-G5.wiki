@@ -13,7 +13,12 @@ Simone Zaccariello
 ## ¿Por qué es interesante este proyecto?
 Nos parece interesante porque usaremos tecnología de Realidad Aumentada y reconocimiento de texto en imágenes para desarrollar un servicio nuevo en el que se pueda conocer el menú de un restaurante a partir de una foto del letrero del restaurante. Esto podría ayudar a los usuarios a elegir dónde comer sin necesidad de entrar a los locales ya que podrían conocer y comparar las cartas sin la necesidad de entrar.
 
-Descripción
-¿Qué queremos hacer?.
-Funcionalidades:
+# Descripción
+## ¿Qué queremos hacer?.
+### Funcionalidades:
+1. Tomar una foto del letrero de un restaurante con el móvil.
+2. La aplicación analizará la foto y, con la ayuda de un algoritmo de Machine Learning, extraer el texto del título.
+3. Una vez obtenido el texto, buscar la información de su menú en internet.
+4. Desplegar un layout del menú con la ayuda de Realidad Aumentada para el usuario.
+
 Tecnologías empleadas:
