@@ -1,6 +1,6 @@
-Documento de Propuesta
+# Documento de Propuesta
 
-Integrantes - Grupo 5
+## Integrantes - Grupo 5
 
 Santiago Bermúdez Fortes
 
