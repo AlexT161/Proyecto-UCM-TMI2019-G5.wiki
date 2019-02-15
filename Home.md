@@ -11,17 +11,19 @@ Andrea  Leonetti
 Simone Zaccariello
 
 ## ¿Por qué es interesante este proyecto?
-Este proyecto significa un reto por dos razones:
+Este proyecto significa un reto por tres razones:
 1. La oportunidad de trabajar con herramientas y tecnologías que no conocemos, lo cual nos dará la oportunidad de desarrollar habilidades que son muy demandadas en el mercado laboral.
 2. La planeación de proyectos siempre es una debilidad, así que el hecho de tener que desarrollar un proyecto en equipo junto con el resto de deberes que tenemos en nuestras vidas académicas, personales y profesionales nos obligará a organizarnos lo mejor posible para poder sacar adelante el proyecto.
 3. Hacer énfasis en la parte multimedia de la programación, ya que solemos dejarla de lado al momento de programar y esto es una parte muy importante de los productos que se comercializan, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor.
 
 ## Motivación
-Nos parece interesante porque usaremos tecnología de Realidad Aumentada y reconocimiento de texto en imágenes para desarrollar un servicio nuevo en el que se pueda conocer el menú de un restaurante a partir de una foto del letrero de la fachada del lugar. Esto podría ayudar a los usuarios a elegir dónde comer sin necesidad de entrar a los locales ya que podrían conocer y comparar la oferta, y si es posible los precios, sin la necesidad de entrar al local.
+Muchas veces, cuando uno visita una ciudad nueva tiene que elegir un lugar para comer, y esto suele ser tedioso al tener que ver la oferta de los restaurantes cercanos uno por uno. Esto lo hacemos entrando al local y preguntando por la carta, o incluso hay restaurantes que tienen la carta fuera del local para mostrarla a los comensales, pero suele suceder que hay mucha gente alrededor de ella, por lo que no podemos verla bien o con calma.
+
+Nuestra propuesta es desarrollar una aplicación para Android que ayude a resolver este problema, y la forma de hacerlo será la siguiente: tomar una foto de la fachada del lugar donde aparezca el letrero con el nombre del local. Una vez que tengamos la foto, poder analizarla y extraer el título del texto y así poder saber cuál es el nombre del restaurante en cuestión. Una vez conociendo el nombre del local podemos buscar el menú en Internet en los sitios web especializados en restaurantes y obtenerlo, para después mostrarlo en una carta diseñada por nosotros con la ayuda de Realidad Aumentada, haciendo el proceso de elegir donde comer más amigable y entretenido para el usuario.
 
 # Descripción
-## ¿Qué queremos hacer?.
-### Funcionalidades:
+
+## Funcionalidades:
 1. Tomar una foto del letrero de un restaurante con el móvil.
 2. La aplicación analizará la foto y, con la ayuda de un algoritmo de Machine Learning, extraer el texto del título.
 3. Una vez obtenido el texto, buscar la información de su menú en internet.
