@@ -29,3 +29,8 @@ Nos parece interesante porque usaremos tecnología de Realidad Aumentada y recon
 
 # Planificación:
 
+Tareas por hitos (al menos I y II)
+○ Documento propuesta y primer sprint
+
+○ Penséis en asignación de las mismas
+(Github OK) ¡Surgirán más!
