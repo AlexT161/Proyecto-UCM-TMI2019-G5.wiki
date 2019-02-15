@@ -1,20 +1,20 @@
 # Documento de Propuesta - ARMenú
-
+### Tecnologías Multimedia e Interacción
 ## **Integrantes - Grupo 5**
 
 Santiago Bermúdez Fortes
 
 John Alexander Torres Rivera
 
-Andrea  Leonetti
+Andrea Leonetti
 
 Simone Zaccariello
 
 ## ¿Por qué es interesante este proyecto?
 Este proyecto significa un reto por las siguientes razones:
-1. La oportunidad de trabajar con herramientas y tecnologías que no conocemos, lo cual nos dará la oportunidad de desarrollar habilidades que son muy demandadas en el mercado laboral.
-2. La planeación de proyectos siempre es una debilidad, así que el hecho de tener que desarrollar un proyecto en equipo junto con el resto de deberes que tenemos en nuestras vidas académicas, personales y profesionales nos obligará a organizarnos lo mejor posible para poder sacar adelante el proyecto.
-3. Hacer énfasis en la parte multimedia de la programación, ya que solemos dejarla de lado al momento de programar y esto es una parte muy importante de los productos que se comercializan, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor.
+1. La oportunidad de trabajar con herramientas y tecnologías que no conocemos, lo cual nos dará la oportunidad de desarrollar habilidades nuevas y reforzar las que ya tenemos, algo muy demandado en el mercado laboral.
+2. La planeación de proyectos siempre es una debilidad en todas las empresas, así que el hecho de tener que desarrollar un proyecto en equipo junto con el resto de deberes que tenemos en nuestras vidas académicas, personales y profesionales en el día a día nos obligará a organizarnos lo mejor posible para poder sacar adelante el proyecto.
+3. Hacer énfasis en la parte multimedia de la programación, ya que, como ingenieros, solemos dejarla de lado al momento de programar y no tener muy en cuenta lo que se le presenta al usuario, y esto es una parte muy importante de los productos que se comercializan ya que los ayuda a destacarse de los demás, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor.
 
 ## Motivación
 Muchas veces, cuando uno visita una ciudad nueva tiene que elegir un lugar para comer, y esto suele ser tedioso al tener que ver la oferta de los restaurantes cercanos uno por uno. Esto lo hacemos entrando al local y preguntando por la carta, o incluso hay restaurantes que tienen la carta fuera del local para mostrarla a los comensales, pero suele suceder que hay mucha gente alrededor de ella, por lo que no podemos verla bien o con calma.
@@ -23,7 +23,7 @@ Nuestra propuesta es desarrollar una aplicación para Android que ayude a resolv
 
 Además de esto, el hecho de intentar integrar tecnologías móviles, Realidad Aumentada y librerías de Machine Learning es muy interesante.
 
-# Descripción
+## Descripción
 
 ## Funcionalidades:
 1. Tomar una foto del letrero de un restaurante con el móvil.
