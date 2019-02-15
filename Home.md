@@ -58,6 +58,12 @@ Riesgo medio:
 
 Que las tecnologías que hayamos elegido no interactúen como esperamos.
 
-Probabilidad: media, tendremos que trabajar desde ya para corroborar si se pueden usar esas tecnologías y sino proponer otras.
+Probabilidad: media, tendremos que trabajar desde ya para corroborar sí se pueden usar esas tecnologías y sino proponer otras.
+
+Riesgo medio:
+
+Que el texto de las imágenes no sea legible o contenga más texto del necesario (por ejemplo un slogan), que haga más difícil encontrar el restaurante en las APIs propuestas.
+
+Probabilidad: media, en todo caso podríamos apoyarnos de la ubicación del local para poder obtener la información del restaurante.
 
 En principio el proyecto parece ser realizable.
