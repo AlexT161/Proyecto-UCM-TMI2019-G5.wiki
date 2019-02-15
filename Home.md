@@ -28,7 +28,8 @@ Nos parece interesante porque usaremos tecnología de Realidad Aumentada y recon
 4. Tecnología de Realidad Virtual para Android, probablemente ARCore.
 
 # Planificación:
-### Crear la aplicación de Android e integrarla con Google Visión y corroborar funcionamiento.
-### Apoyarse de una API con información de locales para poder sacar la información del menú.
-### Crear un Layout atractivo para poder crear la carta del menú ARCode.
+1. Crear la aplicación de Android e integrarla con Google Visión y corroborar funcionamiento. (1ra semana de marzo)
+2. Apoyarse de una API con información de locales para poder sacar la información del menú. (3ra semana de marzo)
+3. Crear un Layout atractivo para poder crear la carta del menú ARCode. (2 semana de abril)
+4. Probar la aplicación en un entorno real. (4 semana de abril)
 
