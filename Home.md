@@ -11,6 +11,12 @@ Andrea  Leonetti
 Simone Zaccariello
 
 ## ¿Por qué es interesante este proyecto?
+Este proyecto significa un reto por dos razones:
+1. La oportunidad de trabajar con herramientas y tecnologías que no conocemos, lo cual nos dará la oportunidad de desarrollar habilidades que son muy demandadas en el mercado laboral.
+2. La planeación de proyectos siempre es una debilidad, así que el hecho de tener que desarrollar un proyecto en equipo junto con el resto de deberes que tenemos en nuestras vidas académicas, personales y profesionales nos obligará a organizarnos lo mejor posible para poder sacar adelante el proyecto.
+3. Hacer énfasis en la parte multimedia de la programación, ya que solemos dejarla de lado al momento de programar y esto es una parte muy importante de los productos que se comercializan, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor.
+
+## Motivación
 Nos parece interesante porque usaremos tecnología de Realidad Aumentada y reconocimiento de texto en imágenes para desarrollar un servicio nuevo en el que se pueda conocer el menú de un restaurante a partir de una foto del letrero de la fachada del lugar. Esto podría ayudar a los usuarios a elegir dónde comer sin necesidad de entrar a los locales ya que podrían conocer y comparar la oferta, y si es posible los precios, sin la necesidad de entrar al local.
 
 # Descripción
