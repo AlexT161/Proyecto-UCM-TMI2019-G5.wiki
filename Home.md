@@ -32,9 +32,3 @@ Nos parece interesante porque usaremos tecnología de Realidad Aumentada y recon
 ### Apoyarse de una API con información de locales para poder sacar la información del menú.
 ### Crear un Layout atractivo para poder crear la carta del menú ARCode.
 
-Tareas por hitos (al menos I y II)
-
-○ Documento propuesta y primer sprint
-
-○ Penséis en asignación de las mismas
-(Github OK) ¡Surgirán más!
