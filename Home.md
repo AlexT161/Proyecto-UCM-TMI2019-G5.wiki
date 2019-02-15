@@ -33,3 +33,23 @@ Nos parece interesante porque usaremos tecnología de Realidad Aumentada y recon
 3. Diseñar un Layout atractivo para poder crear la carta del menú con ARCode. (2 semana de abril)
 4. Probar la aplicación en un entorno real. (4 semana de abril)
 
+# Análisis de Riesgos:
+Riesgo alto:
+
+Qué la dificultad del proyecto sea muy alta
+
+Probabilidad: baja, debemos tener la capacidad de hacerlo.
+
+Riesgo medio:
+
+Que no nos organicemos bien con el resto de los deberes.
+
+Probabilidad: alta, tendremos que apoyarnos en las herramientas de planificación y apegarnos al plan de desarrollo.
+
+Riesgo medio:
+
+Que las tecnologías que hayamos elegido no interactúen como esperamos.
+
+Probabilidad: media, tendremos que trabajar desde ya para corroborar si se pueden usar esas tecnologías y sino proponer otras.
+
+En principio el proyecto parece ser realizable.
