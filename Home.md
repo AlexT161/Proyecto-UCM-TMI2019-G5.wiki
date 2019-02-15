@@ -17,18 +17,18 @@ Este proyecto significa un reto por las siguientes razones:
 3. Hacer énfasis en la parte multimedia de la programación, ya que, como ingenieros, solemos dejarla de lado al momento de programar y no tener muy en cuenta lo que se le presenta al usuario, y esto es una parte muy importante de los productos que se comercializan ya que los ayuda a destacarse de los demás, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor.
 
 ## Motivación
-Muchas veces, cuando uno visita una ciudad nueva tiene que elegir un lugar para comer, y esto suele ser tedioso al tener que ver la oferta de los restaurantes cercanos uno por uno. Esto lo hacemos entrando al local y preguntando por la carta, o incluso hay restaurantes que tienen la carta fuera del local para mostrarla a los comensales, pero suele suceder que hay mucha gente alrededor de ella, por lo que no podemos verla bien o con calma.
+Muchas veces, cuando uno visita una ciudad nueva o simplemente está paseando fuera de casa, tiene que elegir un lugar para comer y esto suele ser tedioso al tener que ver la oferta de los restaurantes cercanos uno por uno. Esto lo hacemos entrando al local y preguntando por la carta. Incluso hay restaurantes que tienen la carta fuera del local para mostrarla a los comensales, pero suele suceder que hay mucha gente alrededor de ella, por lo que no podemos verla bien o verla con calma.
 
-Nuestra propuesta es desarrollar una aplicación para Android que ayude a resolver este problema, y la forma de hacerlo será la siguiente: tomar una foto de la fachada del lugar donde aparezca el letrero con el nombre del local. Una vez que tengamos la foto, poder analizarla y extraer el título del texto y así poder saber cuál es el nombre del restaurante en cuestión. Una vez conociendo el nombre del local podemos buscar el menú en Internet en los sitios web especializados en restaurantes y obtenerlo, para después mostrarlo en una carta diseñada por nosotros con la ayuda de Realidad Aumentada, haciendo el proceso de elegir donde comer más amigable y entretenido para el usuario.
+Nuestra propuesta es desarrollar una aplicación para Android que ayude a resolver este problema y la forma de hacerlo será la siguiente: tomar una foto de la fachada del lugar donde aparezca el letrero con el nombre del local. Una vez que tengamos la foto, poder analizarla y extraer el título del texto y así poder saber cuál es el nombre del restaurante en cuestión. Una vez conociendo el nombre del local podemos buscar el menú en Internet en los sitios web especializados en restaurantes y obtenerlo, para después mostrarlo en una carta diseñada por nosotros con la ayuda de Realidad Aumentada, haciendo el proceso de elegir donde comer más amigable y entretenido para el usuario.
 
 Además de esto, el hecho de intentar integrar tecnologías móviles, Realidad Aumentada y librerías de Machine Learning es muy interesante.
 
 ## Descripción
 
 ## Funcionalidades:
-1. Tomar una foto del letrero de un restaurante con el móvil.
+1. Tomar una foto del letrero/fachada de un restaurante con el móvil.
 2. La aplicación analizará la foto y, con la ayuda de un algoritmo de Machine Learning, extraer el texto del título.
-3. Una vez obtenido el texto, buscar la información de su menú en internet.
+3. Una vez obtenido el texto, buscar la información de su menú en las APIs de las aplicaciones que contienen información de los locales.
 4. Desplegar un layout atractivo del menú con la ayuda de Realidad Aumentada para el usuario.
 
 # Tecnologías empleadas:
