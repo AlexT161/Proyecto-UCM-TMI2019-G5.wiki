@@ -1,5 +1,5 @@
 # ARMenú
-## Tecnologías Multimedia e Interacción - **Integrantes - Grupo 5**
+## **Integrantes - Grupo 5**
 
 Santiago Bermúdez Fortes
 
