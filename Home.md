@@ -1,4 +1,4 @@
-# Documento de Propuesta
+# Documento de Propuesta - ARMenú
 
 ## **Integrantes - Grupo 5**
 
@@ -11,7 +11,7 @@ Andrea  Leonetti
 Simone Zaccariello
 
 ## ¿Por qué es interesante este proyecto?
-Nos parece interesante porque usaremos tecnología de Realidad Aumentada y reconocimiento de texto en imágenes para desarrollar un servicio nuevo en el que se pueda conocer el menú de un restaurante a partir de una foto del letrero del restaurante. Esto podría ayudar a los usuarios a elegir dónde comer sin necesidad de entrar a los locales ya que podrían conocer y comparar las cartas sin la necesidad de entrar.
+Nos parece interesante porque usaremos tecnología de Realidad Aumentada y reconocimiento de texto en imágenes para desarrollar un servicio nuevo en el que se pueda conocer el menú de un restaurante a partir de una foto del letrero de la fachada del lugar. Esto podría ayudar a los usuarios a elegir dónde comer sin necesidad de entrar a los locales ya que podrían conocer y comparar la oferta, y si es posible los precios, sin la necesidad de entrar al local.
 
 # Descripción
 ## ¿Qué queremos hacer?.
@@ -19,13 +19,13 @@ Nos parece interesante porque usaremos tecnología de Realidad Aumentada y recon
 1. Tomar una foto del letrero de un restaurante con el móvil.
 2. La aplicación analizará la foto y, con la ayuda de un algoritmo de Machine Learning, extraer el texto del título.
 3. Una vez obtenido el texto, buscar la información de su menú en internet.
-4. Desplegar un layout del menú con la ayuda de Realidad Aumentada para el usuario.
+4. Desplegar un layout atractivo del menú con la ayuda de Realidad Aumentada para el usuario.
 
 # Tecnologías empleadas:
 1. Java para programar la aplicación en Android.
-2. API de Google Vision para analizar la foto.
+2. Utilizar el API de Google Vision para analizar la foto y obtener el texto.
 3. Alguna API para obtener el contenido del menú, las opciones son Yelp, Foursquare, The Fork, por mencionar algunas.
-4. Tecnología de Realidad Virtual para Android.
+4. Tecnología de Realidad Virtual para Android, probablemente ARCore.
 
 # Planificación:
 
