@@ -1,4 +1,4 @@
-# Documento de Propuesta - ARMenú
+# ARMenú
 ### Tecnologías Multimedia e Interacción
 ## **Integrantes - Grupo 5**
 
