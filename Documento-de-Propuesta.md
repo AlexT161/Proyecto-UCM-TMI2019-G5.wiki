@@ -62,7 +62,7 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 ## Análisis de Riesgos:
 **Riesgo alto:**
 
-Qué la dificultad del proyecto sea muy alta.
+Que la dificultad del proyecto sea muy alta.
 
 Probabilidad: baja, debemos tener la capacidad de hacerlo.
 
@@ -84,11 +84,17 @@ Que el texto de las imágenes no sea legible o contenga más texto del necesario
 
 Probabilidad: media, en todo caso podríamos apoyarnos de la ubicación del local para poder obtener la información del restaurante.
 
+**Riesgo medio:**
+
+Que ninguna API se adapte a nuestros requisitos/desarrollo
+
+Probabilidad: media, en todo caso se propone crear una base de datos con información _dummy_, cambiando el _plan de negocio_ donde ahora los locales se registrarían a nuestro servicio y darnos la información de su menú, y no nosotros los que tengamos que obtener los datos de internet.
+
 **Riesgo bajo:**
 
-Que algún miembro del equipo no trabaje lo suficiente y esto genere recargo de trabajo en los demás compañeros.
+Que algún miembro del equipo no trabaje lo suficiente y esto provoque que la carga de trabajo en los demás compañeros aumente.
 
-Probabilidad: baja, somos un equipo comprometido y con la motivación necesaria y suficiente para aprender del proyecto aportando el conocimiento y la experiencia de cada uno.
+Probabilidad: baja, somos un equipo comprometido, con la motivación necesaria y suficiente para aprender del proyecto aportando el conocimiento y la experiencia de cada uno.
 
 En principio el proyecto parece ser realizable.
 
