@@ -84,4 +84,6 @@ Probabilidad: baja, somos un equipo comprometido y con la motivación necesaria 
 
 En principio el proyecto parece ser realizable.
 
-#Referencias:
+# Referencias:
+[neosentec]. (2016, Septiembre 19). Foodpix - cartas con realidad aumentada para restaurantes y hoteles[archivo de vídeo]. Disponible en:
+[Carta en Realidad Aumentada- ampliación](https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es)
