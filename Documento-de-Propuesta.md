@@ -42,13 +42,21 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 # Planificación:
 ## Tareas e Hitos:
 1.1 Elaboración del documento de propuesta (25 de Febrero) - John y Santiago
+
 1.2 Presentación de la propuesta (28 de Febrero) Andrea y Simone
+
 2.1 Crear la aplicación de Android e integrarla con Google Vision y corroborar funcionamiento. (1ra semana de marzo)
+
 2.2 Presentación del prototipo (28 de Marzo) - Todos
+
 3. Apoyarse de una API con información de locales para poder sacar la información del menú. (3ra semana de marzo)
+
 4. Diseñar un Layout atractivo para poder crear la carta del menú con ARCode. (2 semana de abril)
+
 5. Probar la aplicación en un entorno real. (4 semana de abril)
+
 6. Corrección de errores y entrega del proyecto (12 de Mayo).- Todos
+
 7. Presentación final del proyecto (13 y 16 de Mayo) - Todos
 
 ## Análisis de Riesgos:
@@ -76,7 +84,7 @@ Que el texto de las imágenes no sea legible o contenga más texto del necesario
 
 Probabilidad: media, en todo caso podríamos apoyarnos de la ubicación del local para poder obtener la información del restaurante.
 
-**Riesgo bajo**
+**Riesgo bajo:**
 
 Que algún miembro del equipo no trabaje lo suficiente y esto genere recargo de trabajo en los demás compañeros.
 
