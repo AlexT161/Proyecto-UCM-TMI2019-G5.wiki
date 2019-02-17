@@ -9,13 +9,13 @@ Andrea Leonetti
 
 Simone Zaccariello
 
-## ¿Por qué es interesante este proyecto?
+# ¿Por qué es interesante este proyecto?
 Este proyecto significa un reto por las siguientes razones:
 1. La oportunidad de trabajar con herramientas y tecnologías que no conocemos, lo cual nos permitirá desarrollar habilidades nuevas y reforzar las que ya tenemos, algo muy demandado en el mercado laboral.
 2. La planeación de proyectos siempre es una debilidad en todas las empresas, así que el hecho de tener que desarrollar un proyecto en un equipo interdisciplinar (2 Ingenieros Informáticos Italianos, 1 Ingeniero Informático Mexicano y 2 Ingeniero Mecatrónico Colombiano) junto con el resto de practicas y proyectos que tenemos en nuestras vidas académicas, personales y profesionales en el día a día nos obligará a organizarnos de la mejor manera posible para poder sacar adelante el proyecto.
 3. Hacer énfasis en la parte multimedia de la programación, ya que, como Ingenieros Informáticos, solemos dejarla de lado al momento de programar y no tener muy en cuenta el resultado final hacia el usuario; y esto es una parte esencial de los productos que se comercializan ya que los ayuda a destacarse entre los demás, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor para nuestra carrera profesional.
 
-## Motivación
+# Motivación
 Muchas veces, cuando uno visita una ciudad nueva o simplemente está paseando fuera de casa, tiene que elegir un lugar para comer y esto suele ser tedioso al tener que ver la oferta de los restaurantes cercanos uno por uno (sobre todo si te mueves en un grupo grande); normalmente esto se realiza entrando al local y preguntando por la carta. Incluso hay restaurantes que tienen la carta fuera del local para mostrarla a los comensales, pero suele suceder que hay mucha gente alrededor de ella, por lo que no se puede observar bien o con calma.
 
 Nuestra propuesta es desarrollar una aplicación para Android que ayude a resolver este problema y la forma en la que funcionará nuestra aplicación será la siguiente:
@@ -40,7 +40,7 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 4. Tecnología de Realidad Virtual para Android, probablemente ARCore.
 
 # Planificación:
-##Tareas e Hitos:
+## Tareas e Hitos:
 1.1 Elaboración del documento de propuesta (25 de Febrero) - John y Santiago
 1.2 Presentación de la propuesta (28 de Febrero) Andrea y Simone
 2.1 Crear la aplicación de Android e integrarla con Google Vision y corroborar funcionamiento. (1ra semana de marzo)
@@ -48,30 +48,40 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 3. Apoyarse de una API con información de locales para poder sacar la información del menú. (3ra semana de marzo)
 4. Diseñar un Layout atractivo para poder crear la carta del menú con ARCode. (2 semana de abril)
 5. Probar la aplicación en un entorno real. (4 semana de abril)
+6. Corrección de errores y entrega del proyecto (12 de Mayo).- Todos
+7. Presentación final del proyecto (13 y 16 de Mayo) - Todos
 
-# Análisis de Riesgos:
-Riesgo alto:
+## Análisis de Riesgos:
+**Riesgo alto:**
 
-Qué la dificultad del proyecto sea muy alta
+Qué la dificultad del proyecto sea muy alta.
 
 Probabilidad: baja, debemos tener la capacidad de hacerlo.
 
-Riesgo medio:
+**Riesgo medio:**
 
-Que no nos organicemos bien con el resto de los deberes.
+Que no nos organicemos bien con el resto de los proyectos y compromisos.
 
 Probabilidad: alta, tendremos que apoyarnos en las herramientas de planificación y apegarnos al plan de desarrollo.
 
-Riesgo medio:
+**Riesgo medio:**
 
 Que las tecnologías que hayamos elegido no interactúen como esperamos.
 
-Probabilidad: media, tendremos que trabajar desde ya para corroborar sí se pueden usar esas tecnologías y sino proponer otras.
+Probabilidad: media, tendremos que trabajar desde ya y documentarnos lo suficiente para corroborar sí se pueden usar esas tecnologías, de lo contrario usar otras.
 
-Riesgo medio:
+**Riesgo medio:**
 
 Que el texto de las imágenes no sea legible o contenga más texto del necesario (por ejemplo un slogan), que haga más difícil encontrar el restaurante en las APIs propuestas.
 
 Probabilidad: media, en todo caso podríamos apoyarnos de la ubicación del local para poder obtener la información del restaurante.
 
+**Riesgo bajo**
+
+Que algún miembro del equipo no trabaje lo suficiente y esto genere recargo de trabajo en los demás compañeros.
+
+Probabilidad: baja, somos un equipo comprometido y con la motivación necesaria y suficiente para aprender del proyecto aportando el conocimiento y la experiencia de cada uno.
+
 En principio el proyecto parece ser realizable.
+
+#Referencias:
