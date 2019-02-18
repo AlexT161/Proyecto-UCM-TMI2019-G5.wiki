@@ -109,6 +109,6 @@ En principio el proyecto parece ser realizable.
 
 [Foursquare]. (2019). Foursquare [foursquare](https://developer.foursquare.com/)
 
-[Yelp]. (2019). Yelp![Yelp](https://www.yelp.com/developers)
+[Yelp]. (2019). Yelp! [Yelp](https://www.yelp.com/developers)
 ## Sitios de APIs
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
