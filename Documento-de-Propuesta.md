@@ -106,5 +106,7 @@ En principio el proyecto parece ser realizable.
 [https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es](https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es)
 ## Sitios para extracción de información:
 [TripAdvisor]. (2019). El Tenedor. Disponible en: [eltendedor.es](https://www.eltenedor.es/ciudad/madrid/328022)
+
+[Foursquare]. (2019). Foursquare [foursquare](https://developer.foursquare.com/)
 ## Sitios de APIs
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
