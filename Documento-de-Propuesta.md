@@ -29,6 +29,8 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 
 ## Funcionalidades:
 1. Tomar una foto del letrero/fachada de un restaurante con el móvil.
+![](https://www.foodieandtraveler.com/wp-content/uploads/2017/05/Fachada-Restaurante-Salao-Melao.jpg)
+![](https://www.eladerezo.com/wp-content/uploads/2009/03/fachada-del-restaurante-casa-duque-933x700.jpg)
 2. La aplicación analizará la foto y, con la ayuda de un algoritmo de Machine Learning, extraer el texto del título.
 3. Una vez obtenido el texto, buscar la información de su menú en las APIs de las aplicaciones que contienen información de los locales.
 4. Desplegar un layout del menú atractivo para el usuario con la ayuda de Realidad Aumentada.
