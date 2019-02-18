@@ -108,5 +108,7 @@ En principio el proyecto parece ser realizable.
 [TripAdvisor]. (2019). El Tenedor. Disponible en: [eltendedor.es](https://www.eltenedor.es/ciudad/madrid/328022)
 
 [Foursquare]. (2019). Foursquare [foursquare](https://developer.foursquare.com/)
+
+[Yelp]. (2019). Yelp![Yelp](https://www.yelp.com/developers)
 ## Sitios de APIs
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
