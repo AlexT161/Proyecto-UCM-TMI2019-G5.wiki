@@ -92,6 +92,12 @@ Que ninguna API se adapte a nuestros requisitos/desarrollo
 
 Probabilidad: media, en todo caso se propone crear una base de datos con información _dummy_, cambiando el _plan de negocio_ donde ahora los locales se registrarían a nuestro servicio y darnos la información de su menú, y no nosotros los que tengamos que obtener los datos de internet.
 
+**Riesgo medio:**
+
+Que los móviles con los que contamos no puedan ejecutar el software que desarrollemos.
+
+Probabilidad media: al ser Android, es necesario contemplar constantemente tanto el modelo de los móviles con los que contamos como la versión del Sistema Operativo.
+
 **Riesgo bajo:**
 
 Que algún miembro del equipo no trabaje lo suficiente y esto provoque que la carga de trabajo en los demás compañeros aumente.
