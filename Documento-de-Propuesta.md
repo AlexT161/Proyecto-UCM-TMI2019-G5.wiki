@@ -105,10 +105,10 @@ En principio el proyecto parece ser realizable.
 [neosentec]. (2016, Septiembre 19). Foodpix - cartas con realidad aumentada para restaurantes y hoteles[archivo de vídeo]. Disponible en:
 [https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es](https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es)
 ## Sitios para extracción de información:
-[TripAdvisor]. (2019). El Tenedor. Disponible en: [eltendedor.es](https://www.eltenedor.es/ciudad/madrid/328022)
+[TripAdvisor]. (2019). [El Tenedor](https://www.eltenedor.es/ciudad/madrid/328022)
 
-[Foursquare]. (2019). Foursquare [foursquare](https://developer.foursquare.com/)
+[Foursquare]. (2019). [Foursquare](https://developer.foursquare.com/)
 
-[Yelp]. (2019). Yelp! [Yelp](https://www.yelp.com/developers)
+[Yelp]. (2019). [Yelp!](https://www.yelp.com/developers)
 ## Sitios de APIs
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
