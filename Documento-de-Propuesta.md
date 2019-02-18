@@ -103,8 +103,7 @@ En principio el proyecto parece ser realizable.
 # Referencias:
 ## Ejemplos de cartas:
 ![](https://image.freepik.com/free-vector/restaurant-menu-template_23-2147510410.jpg)
-[neosentec]. (2016, Septiembre 19). Foodpix - cartas con realidad aumentada para restaurantes y hoteles[archivo de vídeo]. Disponible en:
-[https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es](https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es)
+
 ## Sitios para extracción de información:
 [El Tenedor](https://www.eltenedor.es/ciudad/madrid/328022)
 
@@ -113,3 +112,7 @@ En principio el proyecto parece ser realizable.
 [Yelp!](https://www.yelp.com/developers)
 ## Sitios de APIs
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
+
+## Posible mejora
+[neosentec]. (2016, Septiembre 19). Foodpix - cartas con realidad aumentada para restaurantes y hoteles[archivo de vídeo]. Disponible en:
+[https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es](https://www.youtube.com/watch?v=m7Ll1jzJZZ8&vl=es)
