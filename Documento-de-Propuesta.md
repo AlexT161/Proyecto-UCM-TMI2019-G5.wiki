@@ -110,7 +110,10 @@ En principio el proyecto parece ser realizable.
 [Foursquare](https://developer.foursquare.com/)
 
 [Yelp!](https://www.yelp.com/developers)
-## Sitios de APIs
+
+[TripAdvisor](https://developer-tripadvisor.com/content-api/)
+
+## API de Machine Learning
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
 
 ## Posible mejora
