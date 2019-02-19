@@ -92,6 +92,8 @@ Que ninguna API se adapte a nuestros requisitos/desarrollo
 
 Probabilidad: media, en todo caso se propone crear una base de datos con información _dummy_, cambiando el _plan de negocio_ donde ahora los locales se registrarían a nuestro servicio y darnos la información de su menú, y no nosotros los que tengamos que obtener los datos de internet.
 
+Otra solución es hacer Web Scrapping, lo cual nos permitiría descargar el HTML de una página de internet y después buscar en el código lo que nos interese.
+
 **Riesgo medio:**
 
 Que los móviles con los que contamos no puedan ejecutar el software que desarrollemos.
@@ -121,6 +123,9 @@ En principio el proyecto parece ser realizable.
 
 ## API de Machine Learning
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
+
+## Web Scrapping Java
+[JSoup](https://jsoup.org/cookbook/extracting-data/dom-navigation)
 
 ## Posible mejora
 [neosentec]. (2016, Septiembre 19). Foodpix - cartas con realidad aumentada para restaurantes y hoteles[archivo de vídeo]. Disponible en:
