@@ -117,16 +117,16 @@ En principio el proyecto parece ser realizable.
 ![](https://image.freepik.com/free-vector/restaurant-menu-template_23-2147510410.jpg)
 ![](https://image.freepik.com/free-vector/editable-restaurant-menu-template_23-2147494314.jpg)
 ## Sitios para extracción de información:
-[La fourchette SAS].(2019).El Tenedor[online].Disponible en:[https://www.eltenedor.es/ciudad/madrid/328022](https://www.eltenedor.es/ciudad/madrid/328022)
+[La fourchette SAS].(2019).El Tenedor[online].Disponible en: [https://www.eltenedor.es/ciudad/madrid/328022](https://www.eltenedor.es/ciudad/madrid/328022) (Ingresado: 21 Feb 2019)
 
-[Foursquare].(2009).Foursquare[online].Disponible en:[https://developer.foursquare.com](https://developer.foursquare.com)
+[Foursquare]. (2009). Foursquare[online]. Disponible en: [https://developer.foursquare.com](https://developer.foursquare.com) (Ingresado: 21 Feb 2019)
 
-[Yelp!].(2004).Yelp![online].Disponible en:[https://www.yelp.com/developers](https://www.yelp.com/developers)
+[Yelp!]. (2004). Yelp![online]. Disponible en: [https://www.yelp.com/developers](https://www.yelp.com/developers) (Ingresado: 21 Feb 2019)
 
-[TripAdvisor].(2000).TripAdvisor[online].Disponible en: [https://developer-tripadvisor.com/content-api/](https://developer-tripadvisor.com/content-api/)
+[TripAdvisor]. (2000). TripAdvisor[online]. Disponible en: [https://developer-tripadvisor.com/content-api/](https://developer-tripadvisor.com/content-api/) (Ingresado: 21 Feb 2019)
 
 ## API de Machine Learning
-[Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
+[Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es) (Ingresado: 21 Feb 2019)
 
 ## Web Scrapping Java
 [JSoup](https://jsoup.org/cookbook/extracting-data/dom-navigation)
