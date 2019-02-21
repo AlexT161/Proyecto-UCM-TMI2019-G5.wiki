@@ -129,7 +129,7 @@ En principio el proyecto parece ser realizable.
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es) (Ingresado: 21 Feb 2019)
 
 ## Web Scrapping Java
-[JSoup](https://jsoup.org/cookbook/extracting-data/dom-navigation)
+[JSoup]. (2009). [https://jsoup.org/cookbook/extracting-data/dom-navigation](https://jsoup.org/cookbook/extracting-data/dom-navigation) (Ingresado: 21 Feb 2019)
 
 ## Posible mejora
 [neosentec]. (2016, Septiembre 19). Foodpix - cartas con realidad aumentada para restaurantes y hoteles[archivo de vídeo]. Disponible en:
