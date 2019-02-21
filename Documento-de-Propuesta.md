@@ -31,13 +31,14 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 1. Tomar una foto del letrero/fachada de un restaurante con el móvil.
 ![](https://www.foodieandtraveler.com/wp-content/uploads/2017/05/Fachada-Restaurante-Salao-Melao.jpg)
 ![](https://www.eladerezo.com/wp-content/uploads/2009/03/fachada-del-restaurante-casa-duque-933x700.jpg)
+![](https://i.ibb.co/MPm5Xgw/Smartphone-Foto-Restaurante.png)
+
 2. La aplicación analizará la foto y, con la ayuda de un algoritmo de _Machine Learning_, extraer el texto del título.
+![](https://i.ibb.co/TvGBNk9/Smartphone-Foto-Restaurante2.png)
 3. Una vez obtenido el texto, buscar la información de su menú en las APIs de las aplicaciones que contienen información de los locales.
 4. Desplegar un layout del menú atractivo para el usuario con la ayuda de Realidad Aumentada.
-
-![](https://i.ibb.co/MPm5Xgw/Smartphone-Foto-Restaurante.png)
-![](https://i.ibb.co/TvGBNk9/Smartphone-Foto-Restaurante2.png)
 ![](https://i.ibb.co/xDSTwSB/Smartphone-Layout-Menu.png)
+
 
 ## Tecnologías empleadas:
 1. Java para programar la aplicación en Android.
