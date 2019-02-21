@@ -9,12 +9,6 @@ Andrea Leonetti
 
 Simone Zaccariello
 
-# ¿Por qué es interesante este proyecto?
-Este proyecto significa un reto por las siguientes razones:
-1. La oportunidad de trabajar con herramientas y tecnologías que no conocemos, lo cual nos permitirá desarrollar habilidades nuevas y reforzar las que ya tenemos, algo muy demandado en el mercado laboral.
-2. La planeación de proyectos siempre es una debilidad en todas las empresas, así que el hecho de tener que desarrollar un proyecto en un equipo interdisciplinar (2 Ingenieros Informáticos Italianos, 1 Ingeniero Informático Mexicano y 2 Ingeniero Mecatrónico Colombiano) junto con el resto de practicas y proyectos que tenemos en nuestras vidas académicas, personales y profesionales en el día a día nos obligará a organizarnos de la mejor manera posible para poder sacar adelante el proyecto.
-3. Hacer énfasis en la parte multimedia de la programación, ya que, como Ingenieros Informáticos, solemos dejarla de lado al momento de programar y no tener muy en cuenta el resultado final hacia el usuario; y esto es una parte esencial de los productos que se comercializan ya que los ayuda a destacarse entre los demás, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor para nuestra carrera profesional.
-
 # Motivación
 Muchas veces, cuando uno visita una ciudad nueva o simplemente está paseando fuera de casa, tiene que elegir un lugar para comer y esto suele ser tedioso al tener que ver la oferta de los restaurantes cercanos uno por uno (sobre todo si te mueves en un grupo grande); normalmente esto se realiza entrando al local y preguntando por la carta. Incluso hay restaurantes que tienen la carta fuera del local para mostrarla a los comensales, pero suele suceder que hay mucha gente alrededor de ella, por lo que no se puede observar bien o con calma.
 
@@ -22,6 +16,12 @@ Nuestra propuesta es desarrollar una aplicación para Android que ayude a resolv
 Tomar una foto de la fachada del lugar donde aparezca el letrero con el nombre del local; una vez que tengamos la foto, analizarla para extraer el título del texto y así poder saber cuál es el nombre del restaurante en cuestión. Con esta información podemos buscar el menú en Internet en los sitios web especializados en restaurantes y convertirlo en formato texto para después mostrarlo en una carta diseñada por nosotros con la ayuda de Realidad Aumentada, haciendo el proceso de elegir donde comer más amigable y entretenido para el usuario.
 
 Además de esto, el hecho de intentar integrar tecnologías móviles, Realidad Aumentada y librerías de Machine Learning es muy interesante.
+
+# ¿Por qué es interesante este proyecto?
+Este proyecto significa un reto por las siguientes razones:
+1. La oportunidad de trabajar con herramientas y tecnologías que no conocemos, lo cual nos permitirá desarrollar habilidades nuevas y reforzar las que ya tenemos, algo muy demandado en el mercado laboral.
+2. La planeación de proyectos siempre es una debilidad en todas las empresas, así que el hecho de tener que desarrollar un proyecto en un equipo interdisciplinar (2 Ingenieros Informáticos Italianos, 1 Ingeniero Informático Mexicano y 2 Ingeniero Mecatrónico Colombiano) junto con el resto de practicas y proyectos que tenemos en nuestras vidas académicas, personales y profesionales en el día a día nos obligará a organizarnos de la mejor manera posible para poder sacar adelante el proyecto.
+3. Hacer énfasis en la parte multimedia de la programación, ya que, como Ingenieros Informáticos, solemos dejarla de lado al momento de programar y no tener muy en cuenta el resultado final hacia el usuario; y esto es una parte esencial de los productos que se comercializan ya que los ayuda a destacarse entre los demás, por lo que conocer y resolver problemas en este lado del producto será muy enriquecedor para nuestra carrera profesional.
 
 # Descripción
 
