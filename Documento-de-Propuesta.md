@@ -35,6 +35,10 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 3. Una vez obtenido el texto, buscar la información de su menú en las APIs de las aplicaciones que contienen información de los locales.
 4. Desplegar un layout del menú atractivo para el usuario con la ayuda de Realidad Aumentada.
 
+![](https://i.ibb.co/MPm5Xgw/Smartphone-Foto-Restaurante.png)
+![](https://i.ibb.co/TvGBNk9/Smartphone-Foto-Restaurante2.png)
+![](https://i.ibb.co/xDSTwSB/Smartphone-Layout-Menu.png)
+
 ## Tecnologías empleadas:
 1. Java para programar la aplicación en Android.
 2. Utilizar el API de Google Vision para analizar la foto y obtener el texto.
