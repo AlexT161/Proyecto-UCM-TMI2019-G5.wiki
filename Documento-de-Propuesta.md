@@ -118,12 +118,9 @@ En principio el proyecto parece ser realizable.
 ![](https://image.freepik.com/free-vector/editable-restaurant-menu-template_23-2147494314.jpg)
 ## Sitios para extracción de información:
 [La fourchette SAS].(2019).El Tenedor[online].Disponible en:[https://www.eltenedor.es/ciudad/madrid/328022](https://www.eltenedor.es/ciudad/madrid/328022)
-
-[Foursquare](https://developer.foursquare.com/)
-
-[Yelp!](https://www.yelp.com/developers)
-
-[TripAdvisor](https://developer-tripadvisor.com/content-api/)
+[Foursquare].(2009).Foursquare[online].Disponible en:[https://developer.foursquare.com]
+[Yelp!].(2004).Yelp![online].Disponible en:[https://www.yelp.com/developers]
+[TripAdvisor].(2000).TripAdvisor[online].Disponible en: [https://developer-tripadvisor.com/content-api/])
 
 ## API de Machine Learning
 [Google Vision]. (2019). [cloud.google.com](https://cloud.google.com/vision/?hl=es)
