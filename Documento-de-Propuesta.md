@@ -52,15 +52,21 @@ La descripción explicada en el paso anterior sería la funcionalidad inicial de
 
 1.2 Presentación de la propuesta (28 de Febrero) Andrea y Simone
 
-2.1 Crear la aplicación de Android e integrarla con Google Vision y corroborar funcionamiento. (1ra semana de marzo)
+2.1 Interactuar con Google Vision para conocer su funcionamiento y alcance. (1 de marzo) - Todos
 
-2.2 Presentación del prototipo (28 de Marzo) - Todos
+2.2 Interactuar con tutoriales de Android para familiarizarse con el entorno de desarrollo para conocer su funcionamiento y alcance. (8 de marzo) - Todos
 
-3. Apoyarse de una API con información de locales para poder sacar la información del menú. (3ra semana de marzo)
+2.3 Crear la aplicación de Android e integrarla con Google Vision y corroborar funcionamiento. (15 de marzo) - Todos
 
-4. Diseñar un Layout atractivo para poder crear la carta del menú con ARCode. (2 semana de abril)
+2.4 Trabajar con las APIs para saber cual se adapta a nuestros objetivos (22 de marzo) - Todos
 
-5. Probar la aplicación en un entorno real. (4 semana de abril)
+2.5 Presentación del prototipo (28 de Marzo) - Todos
+
+3. Apoyarse de una API con información de locales para poder sacar la información del menú. (4 de abril) - Todos
+
+4. Diseñar un Layout atractivo para poder crear la carta del menú con ARCode. (12 de abril) - Todos
+
+5. Probar la aplicación en un entorno real. (26 semana de abril) - Todos
 
 6. Corrección de errores y entrega del proyecto (12 de Mayo).- Todos
 
