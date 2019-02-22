@@ -73,37 +73,33 @@ Que la dificultad del proyecto sea muy alta.
 
 Probabilidad: baja, debemos tener la capacidad de hacerlo.
 
+Solución: organizarse bien desde un inicio y buscar dividir las tareas y objetivos a corto, mediano y largo plazo.
+
 **Riesgo medio:**
 
 Que no nos organicemos bien con el resto de los proyectos y compromisos.
 
 Probabilidad: alta, tendremos que apoyarnos en las herramientas de planificación y apegarnos al plan de desarrollo.
 
+Solución: organizarse bien desde un inicio y buscar dividir las tareas y objetivos a corto, mediano y largo plazo.
+
 **Riesgo medio:**
 
 Que las tecnologías que hayamos elegido no interactúen como esperamos.
 
-Probabilidad: media, tendremos que trabajar desde ya y documentarnos lo suficiente para corroborar sí se pueden usar esas tecnologías, de lo contrario usar otras.
+Probabilidad: media, tendremos que trabajar desde ya y documentarnos lo suficiente para corroborar si se pueden usar esas tecnologías, de lo contrario usar otras.
 
-**Riesgo medio:**
-
-Que el texto de las imágenes no sea legible o contenga más texto del necesario (por ejemplo un slogan), que haga más difícil encontrar el restaurante en las APIs propuestas.
-
-Probabilidad: media, en todo caso podríamos apoyarnos de la ubicación del local para poder obtener la información del restaurante.
+Solución: tener varias opciones en caso de contingencia por si llegara a ser que algo no nos funcione.
 
 **Riesgo medio:**
 
 Que ninguna API se adapte a nuestros requisitos/desarrollo
 
-Probabilidad: media, en todo caso se propone crear una base de datos con información _dummy_, cambiando el _plan de negocio_ donde ahora los locales se registrarían a nuestro servicio y darnos la información de su menú, y no nosotros los que tengamos que obtener los datos de internet.
+Probabilidad: media, buscar soluciones alternativas.
+
+Solución: en todo caso se propone crear una base de datos con información _dummy_, cambiando el _plan de negocio_ donde ahora los locales se registrarían a nuestro servicio y darnos la información de su menú, y no nosotros los que tengamos que obtener los datos de internet.
 
 Otra solución es hacer Web Scrapping, lo cual nos permitiría descargar el HTML de una página de internet y después buscar en el código lo que nos interese.
-
-**Riesgo medio:**
-
-Que los móviles con los que contamos no puedan ejecutar el software que desarrollemos.
-
-Probabilidad media: al ser Android, es necesario contemplar constantemente tanto el modelo de los móviles con los que contamos como la versión del Sistema Operativo.
 
 **Riesgo bajo:**
 
@@ -112,6 +108,8 @@ Que algún miembro del equipo no trabaje lo suficiente y esto provoque que la ca
 Probabilidad: baja, somos un equipo comprometido, con la motivación necesaria y suficiente para aprender del proyecto aportando el conocimiento y la experiencia de cada uno.
 
 En principio el proyecto parece ser realizable.
+
+Solución: En caso de que algún miembro del equipo no trabaje o deserte de la asignatura, el resto de los miembros tendremos que redoblar esfuerzos.
 
 # Referencias:
 ## Ejemplos de cartas:
