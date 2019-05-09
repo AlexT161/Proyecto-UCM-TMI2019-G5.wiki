@@ -4,4 +4,4 @@
 
 [3 - Presentación Primer Prototipo](https://github.com/AlexT161/Proyecto-UCM-TMI2019-G5/wiki/3.-Presentaci%C3%B3n-Primer-Prototipo)
 
-[4.-Documentación](https://github.com/AlexT161/Proyecto-UCM-TMI2019-G5/wiki/4.-Documentaci%C3%B3n)
+[4 - Documentación](https://github.com/AlexT161/Proyecto-UCM-TMI2019-G5/wiki/4.-Documentaci%C3%B3n)
